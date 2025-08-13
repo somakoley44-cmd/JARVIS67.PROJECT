@@ -1,0 +1,5 @@
+{
+  "name": "J.A.R.V.I.S.",
+  "description": "An AI assistant that can answer any question, connected to the internet to provide up-to-date information and sources.",
+  "requestFramePermissions": []
+}
